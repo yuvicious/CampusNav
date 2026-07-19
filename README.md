@@ -27,6 +27,8 @@ CampusNav is a web-based campus navigation system developed as a minor project. 
 ```
 CampusNav/
 │── index.html
+│── styles.css
+│── script.js
 │── README.md
 ```
 
